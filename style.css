@@ -1,0 +1,67 @@
+body {
+  margin: 0;
+  font-family: sans-serif;
+  background: #f3f3f3;
+  padding: 20px;
+}
+
+.gallery {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.gallery__title {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.gallery__controls {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.gallery__btn {
+  background: #666;
+  color: #fff;
+  padding: 10px 20px;
+  margin: 0 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.gallery__btn:hover {
+  background: #999;
+}
+
+.gallery__loader {
+  text-align: center;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.hidden {
+  display: none;
+}
+
+.gallery__list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  justify-content: center;
+}
+
+.gallery__item {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0 0 9px rgba(0, 0, 0, 0.1);
+}
+
+@media (max-width: 600px) {
+  .gallery__item {
+    width: 100%;
+    height: auto;
+  }
+}
